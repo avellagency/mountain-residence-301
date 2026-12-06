@@ -358,7 +358,7 @@ p{margin:0 0 1em}
 @media (max-width:600px){
   body{font-size:16px}
   .hero{min-height:100svh;min-height:100lvh}
-  .hero-copy{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+  .hero-copy{padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
   .hero h1{font-size:clamp(46px,13vw,64px)}
   .hero-actions .btn{width:100%}
   .strip-head{flex-direction:column;align-items:flex-start}
